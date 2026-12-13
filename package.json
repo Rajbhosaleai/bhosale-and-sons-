@@ -1,0 +1,12 @@
+{
+  "name": "sc-bhosale-quotation",
+  "version": "1.0.0",
+  "description": "S.C. BHOSALE – Automatic Quotation Generator Website",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "pdf-lib": "^1.17.1"
+  }
+}
